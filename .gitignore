@@ -1,0 +1,7 @@
+datasets/
+datasets.zip
+notebooks.zip
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
